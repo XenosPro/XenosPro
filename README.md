@@ -1,15 +1,18 @@
-[README.md](https://github.com/user-attachments/files/31890290/README.md)
-# Hi, I'm anis
+# Hi, I'm Anis
 
-Self-taught builder, currently focused on deep learning and API-driven tools. I learn by finishing things — most of what's below started as a bug I couldn't explain.
+AI & Machine Learning developer building end-to-end projects with Python, data, APIs and deployed applications.
 
-## What I'm working on
-- **Medical Insurance Cost Prediction** — a full regression pipeline (EDA → cleaning → encoding → model comparison) that predicts insurance charges from a person's details. Best model (XGBoost) scores R² = 0.893. [Read the recap →](https://xenospro.github.io/Portfolio/insurance_project_recap.html)
-- Ongoing regression practice: an employee salary predictor and a gym-membership calorie estimator
-- A small tool built on an LLM API, in progress
+## Featured projects
 
-## Also built
-- [Flappy Bird](https://xenospro.github.io/flappy-bird/) — a full clone built from scratch in HTML/CSS/JS
+- [Portfolio](https://xenospro.github.io/Portfolio/) — selected AI, ML and full-stack projects.
+- [Insurance Cost Predictor](https://github.com/XenosPro/insurance-calculator) — regression project with XGBoost and Streamlit.
+- [Project Alpha](https://portfolio-jtfvvzbahmudyad4e7binz.streamlit.app/) — LLM-powered machine-learning quiz engine.
+- [Flappy Bird](https://xenospro.github.io/flappy-bird/) — browser game built with HTML5 Canvas and JavaScript.
+
+## Stack
+
+Python · Pandas · NumPy · Scikit-learn · XGBoost · TensorFlow · Keras · FastAPI · Streamlit · React · TypeScript · Supabase · Git/GitHub
 
 ## Portfolio
-[xenospro.github.io/Portfolio](https://xenospro.github.io/Portfolio/)
+
+https://xenospro.github.io/Portfolio/

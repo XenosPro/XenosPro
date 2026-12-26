@@ -1,20 +1,22 @@
-# Hi, I'm Anis
+# Anis Abdesselamyene
 
-AI & Machine Learning developer building end-to-end projects with Python, data, APIs and deployed applications.
+**AI & Machine Learning Developer** · Algeria
 
-## Featured projects
+I build machine learning applications and web tools. My background in pharmaceutical engineering led me to explore how models fit into laboratory software, from Python training pipelines to inference in the browser.
 
-- [Portfolio](https://xenospro.github.io/Portfolio/) — selected AI, ML and full-stack projects.
-- [Insurance Cost Predictor](https://github.com/XenosPro/insurance-calculator) — regression project with XGBoost and Streamlit.
-- [Project Alpha](https://portfolio-jtfvvzbahmudyad4e7binz.streamlit.app/) — LLM-powered machine-learning quiz engine.
-- [Tally — Budget & Expense Tracker](https://github.com/XenosPro/health-hub) — full-stack finance app with Supabase and AI-assisted receipt extraction.
-- [Transfer Learning Study](https://github.com/XenosPro/BrainerX_homeworks/blob/main/transfer_learning.ipynb) — deep-learning comparison of pretrained CNN architectures.
-- [Flappy Bird](https://xenospro.github.io/flappy-bird/) — browser game built with HTML5 Canvas and JavaScript.
+[Portfolio](https://anis-abdesselamyene.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anis-abdesselamyene-b68036235/)
 
-## Stack
+## Selected work
 
-Python · Pandas · NumPy · Scikit-learn · XGBoost · TensorFlow · Keras · FastAPI · Streamlit · React · TypeScript · Supabase · Git/GitHub
+| Project | What I built |
+| --- | --- |
+| [Al-Azhar Medical Lab](https://github.com/XenosPro/al-azhar-medical-lab) | Appointment booking and dashboards alongside educational CKD screening, blood-cell classification and a laboratory assistant. |
+| [Project Nexus](https://github.com/XenosPro/project-nexus-n8n) | An n8n prototype that routes English and French customer inquiries, flags duplicates and prepares replies for human review. |
+| Tebnidja Cherchelloise | A private restaurant ordering demo with an interactive menu, a shopping cart and WhatsApp order drafts. |
+| [Project Velocity](https://github.com/XenosPro/project-velocity) | A first-person browser parkour game with WebGL rendering, deterministic physics and replay-verified leaderboard times. |
 
-## Portfolio
+## Tools I use
 
-https://anis-abdesselamyene.vercel.app/
+- **Machine learning** · Python, pandas, scikit-learn, TensorFlow, Keras
+- **Web applications** · FastAPI, React, TypeScript, Supabase
+- **Automation** · n8n, JavaScript, REST APIs
